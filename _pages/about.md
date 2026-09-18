@@ -50,6 +50,7 @@ Wanyun Cui is an associate professor at the School of Computing and Artificial I
 
 Published
 
+1. Linqiu Zhang, Xinnan Guo, Zixuan Zhao, Shuyang Cai, Qianle Wang, Wanqing Xu, Xuan Lin, **Wanyun Cui**, DETECTWILD: In-the-Wild AI-Generated Text Detection Benchmark, (**ICASSP 2026, CCF B**)
 1. **Wanyun Cui**, Mingwei Xu, Homogeneous Keys, Heterogeneous Values: Exploiting Local KV Cache Asymmetry for Long-Context LLMs, (**NeurIPS 2025, CCF A**)
 2. **Wanyun Cui**, Qianle Wang, Cherry on Top: Parameter Heterogeneity and Quantization in Large Language Models, (**NeurIPS 2024, CCF A**) [paper](https://proceedings.neurips.cc/paper_files/paper/2024/file/6fcc2190f456464160921e98393bf50e-Paper-Conference.pdf) [code]([wangitu/CherryQ](https://github.com/wangitu/CherryQ))
 3. **Wanyun Cui**, Qianle Wang, Ada-Instruct: Adapting Instruction Generators for Complex Reasoning, (**EMNLP Findings 2024, CCF B**) [paper](https://aclanthology.org/2024.findings-emnlp.409.pdf) [code]([wangitu/Ada-Instruct](https://github.com/wangitu/Ada-Instruct))
