@@ -32,6 +32,8 @@ Wanyun Cui is an associate professor at the School of Computing and Artificial I
 
 🔥 ***News*** 🔥
 
+1. 2026/12. Two papers on linear attention accepted to ICLR 2027.
+1. 2026/12. One paper on KV cache eviction accepted to AAAI 2027.
 1. 2025/10. I have been selected as a NeurIPS 2025 "Reviewer: Top Reviewer".
 1. 2025/09. One paper on large language model long-context inference accepted to NeurIPS 2025.
 1. 2024/09. One paper on large language model quantization accepted to NeurIPS 2024.
@@ -50,6 +52,9 @@ Wanyun Cui is an associate professor at the School of Computing and Artificial I
 
 Published
 
+1. **Wanyun Cui**, A Hippocampus for Linear Attention: An Exact Memory for What the Recurrent State Forgets, (**ICLR 2027, CCF A**) [paper](https://arxiv.org/abs/2607.02303)
+1. Zirui Xu, Mingwei Xu, **Wanyun Cui**, Beyond State Capacity: Diagnosing and Improving Multi-Slot Linear Attention through Selectivity, (**ICLR 2027, CCF A**) [paper](https://openreview.net/forum?id=kAttAV21WX)
+1. Changyang Zeng, **Wanyun Cui**, Louder from Afar: Distance-Calibrated KV Cache Eviction, (**AAAI 2027, CCF A**)
 1. Linqiu Zhang, Xinnan Guo, Zixuan Zhao, Shuyang Cai, Qianle Wang, Wanqing Xu, Xuan Lin, **Wanyun Cui**, DETECTWILD: In-the-Wild AI-Generated Text Detection Benchmark, (**ICASSP 2026, CCF B**)
 1. **Wanyun Cui**, Mingwei Xu, Homogeneous Keys, Heterogeneous Values: Exploiting Local KV Cache Asymmetry for Long-Context LLMs, (**NeurIPS 2025, CCF A**)
 2. **Wanyun Cui**, Qianle Wang, Cherry on Top: Parameter Heterogeneity and Quantization in Large Language Models, (**NeurIPS 2024, CCF A**) [paper](https://proceedings.neurips.cc/paper_files/paper/2024/file/6fcc2190f456464160921e98393bf50e-Paper-Conference.pdf) [code]([wangitu/CherryQ](https://github.com/wangitu/CherryQ))
