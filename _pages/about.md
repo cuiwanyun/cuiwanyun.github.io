@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-Wanyun Cui is an associate professor at the School of Computing and Artificial Intelligence, Shanghai University of Finance and Economics. He leads the SCALE Lab (SUFE Cognitive AI & Language Exploration Lab) here. His research interests lie at the large language model inference. He has published 20+ papers in NeurIPS, ICLR, SIGMOD, PVLDB, IJCAI, AAAI, ACL, and EMNLP. He has been recognized as an **AI 2000 Most Influential Scholar Honorable Mention (2012-2021, 2013-2022)** and has won the ACM China Outstanding Doctoral Dissertation Nomination Award (top 4 in China) and the ACM Shanghai Outstanding Doctoral Dissertation Award (top 2 in Shanghai).
+Wanyun Cui is an associate professor at the School of Computing and Artificial Intelligence, Shanghai University of Finance and Economics. He leads the SCALE Lab (SUFE Cognitive AI & Language Exploration Lab) here. His research interests lie at the large language model inference. He has published 20+ papers in NeurIPS, ICLR, SIGMOD, PVLDB, IJCAI, AAAI, ACL, and EMNLP. He serves as an Area Chair for ICLR and ICML. He has been recognized as an **AI 2000 Most Influential Scholar Honorable Mention (2012-2021, 2013-2022)** and has won the ACM China Outstanding Doctoral Dissertation Nomination Award (top 4 in China) and the ACM Shanghai Outstanding Doctoral Dissertation Award (top 2 in Shanghai).
 
 **Current Research Projects**
 
@@ -32,8 +32,10 @@ Wanyun Cui is an associate professor at the School of Computing and Artificial I
 
 🔥 ***News*** 🔥
 
+1. 2026/12. I will serve as an Area Chair for ICML 2027.
 1. 2026/12. Two papers on linear attention accepted to ICLR 2027.
 1. 2026/12. One paper on KV cache eviction accepted to AAAI 2027.
+1. 2026/09. I served as an Area Chair for ICLR 2027.
 1. 2025/10. I have been selected as a NeurIPS 2025 "Reviewer: Top Reviewer".
 1. 2025/09. One paper on large language model long-context inference accepted to NeurIPS 2025.
 1. 2024/09. One paper on large language model quantization accepted to NeurIPS 2024.
